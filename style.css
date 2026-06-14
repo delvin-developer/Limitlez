@@ -1,0 +1,554 @@
+/* ==================================================
+   LIMITLEZZ NETWORK
+   PREMIUM MEDIEVAL THEME
+================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root{
+
+    --gold:#d4af37;
+    --gold-light:#f4d03f;
+    --gold-dark:#9f7c17;
+
+    --bg:#0a0a0a;
+    --bg2:#111111;
+    --bg3:#1a1a1a;
+
+    --text:#ffffff;
+    --text-muted:#b9b9b9;
+
+    --glass:rgba(255,255,255,.06);
+    --border:rgba(255,255,255,.08);
+
+    --shadow:
+    0 10px 30px rgba(0,0,0,.35);
+
+}
+
+/* ==================================================
+   GLOBAL
+================================================== */
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    background:
+    linear-gradient(
+    180deg,
+    #050505,
+    #0f0f0f,
+    #141414);
+
+    color:var(--text);
+
+    font-family:'Inter',sans-serif;
+
+    overflow-x:hidden;
+
+}
+
+h1,h2,h3,h4,h5,h6{
+
+    font-family:'Cinzel',serif;
+    font-weight:700;
+
+}
+
+a{
+
+    text-decoration:none;
+
+}
+
+section{
+
+    position:relative;
+
+}
+
+/* ==================================================
+   CUSTOM SCROLLBAR
+================================================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#111;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--gold);
+    border-radius:50px;
+
+}
+
+/* ==================================================
+   NAVBAR
+================================================== */
+
+.navbar{
+
+    background:
+    rgba(10,10,10,.85) !important;
+
+    backdrop-filter:blur(18px);
+
+    border-bottom:
+    1px solid rgba(255,255,255,.05);
+
+}
+
+.navbar-brand{
+
+    font-family:'Cinzel',serif;
+    letter-spacing:2px;
+
+}
+
+.nav-link{
+
+    color:white !important;
+
+    margin-left:8px;
+
+    transition:.3s;
+
+}
+
+.nav-link:hover{
+
+    color:var(--gold) !important;
+
+    transform:translateY(-2px);
+
+}
+
+/* ==================================================
+   HERO
+================================================== */
+
+body{
+
+    background:
+    linear-gradient(
+    rgba(0,0,0,.75),
+    rgba(0,0,0,.80)
+    ),
+    url('Background.png');
+
+    background-size:cover;
+    background-position:center center;
+    background-attachment:fixed;
+    background-repeat:no-repeat;
+
+    color:white;
+    font-family:'Inter',sans-serif;
+    overflow-x:hidden;
+
+}
+
+.hero-section h1{
+
+    font-size:clamp(3rem,8vw,7rem);
+
+    text-shadow:
+    0 0 20px rgba(212,175,55,.4);
+
+}
+
+.hero-section p{
+
+    color:#ddd;
+
+}
+
+.hero-section .btn{
+
+    border-radius:50px;
+
+}
+
+/* ==================================================
+   BUTTONS
+================================================== */
+
+.btn-warning{
+
+    background:var(--gold);
+    border:none;
+    color:black;
+    font-weight:700;
+
+}
+
+.btn-warning:hover{
+
+    background:var(--gold-light);
+
+    transform:translateY(-3px);
+
+    box-shadow:
+    0 0 25px rgba(212,175,55,.4);
+
+}
+
+.btn{
+
+    transition:.3s ease;
+
+}
+
+/* ==================================================
+   GLASS CARDS
+================================================== */
+
+.card{
+
+    background:var(--glass);
+
+    backdrop-filter:blur(15px);
+
+    border:
+    1px solid var(--border);
+
+    color:white;
+
+    border-radius:22px;
+
+    overflow:hidden;
+
+    transition:.35s;
+
+}
+
+.card:hover{
+
+    transform:
+    translateY(-8px);
+
+    box-shadow:
+    0 20px 40px rgba(0,0,0,.4);
+
+}
+
+.card-body{
+
+    padding:2rem;
+
+}
+
+.card h4,
+.card h3{
+
+    color:var(--gold);
+
+}
+
+/* ==================================================
+   IMAGES
+================================================== */
+
+img{
+
+    max-width:100%;
+
+}
+
+.card img{
+
+    transition:.5s;
+
+}
+
+.card:hover img{
+
+    transform:scale(1.05);
+
+}
+
+/* ==================================================
+   SECTIONS
+================================================== */
+
+.bg-light{
+
+    background:
+    linear-gradient(
+    180deg,
+    #161616,
+    #1c1c1c
+    ) !important;
+
+}
+
+.bg-dark{
+
+    background:
+    linear-gradient(
+    180deg,
+    #0b0b0b,
+    #111
+    ) !important;
+
+}
+
+.bg-black{
+
+    background:#050505 !important;
+
+}
+
+/* ==================================================
+   TABLES
+================================================== */
+
+.table{
+
+    color:white;
+
+}
+
+.table thead{
+
+    background:var(--gold);
+
+    color:black;
+
+}
+
+.table-striped tbody tr:nth-child(even){
+
+    background:
+    rgba(255,255,255,.03);
+
+}
+
+/* ==================================================
+   ALERTS
+================================================== */
+
+.alert{
+
+    border:none;
+
+    border-radius:18px;
+
+}
+
+.alert-warning{
+
+    background:
+    rgba(212,175,55,.15);
+
+    color:#fff;
+
+}
+
+/* ==================================================
+   BADGES
+================================================== */
+
+.badge{
+
+    padding:.7rem 1rem;
+
+    border-radius:50px;
+
+}
+
+/* ==================================================
+   FOOTER
+================================================== */
+
+footer{
+
+    border-top:
+    1px solid rgba(255,255,255,.05);
+
+}
+
+footer h4{
+
+    color:var(--gold);
+
+}
+
+/* ==================================================
+   GALLERY
+================================================== */
+
+.gallery-item{
+
+    transition:.4s;
+
+}
+
+.gallery-item:hover{
+
+    transform:scale(1.03);
+
+}
+
+/* ==================================================
+   SOCIAL ICONS
+================================================== */
+
+.bi{
+
+    transition:.3s;
+
+}
+
+.bi:hover{
+
+    color:var(--gold);
+
+    transform:scale(1.2);
+
+}
+
+/* ==================================================
+   FEATURED GLOW
+================================================== */
+
+.border-warning{
+
+    border:
+    2px solid var(--gold) !important;
+
+    box-shadow:
+    0 0 25px rgba(212,175,55,.35);
+
+}
+
+/* ==================================================
+   TEXT
+================================================== */
+
+.text-muted{
+
+    color:var(--text-muted) !important;
+
+}
+
+.lead{
+
+    color:#d6d6d6;
+
+}
+
+/* ==================================================
+   ANIMATIONS
+================================================== */
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+.card,
+h1,
+h2,
+h3{
+
+    animation:
+    fadeUp .8s ease;
+
+}
+
+/* ==================================================
+   STATS
+================================================== */
+
+.stats-box{
+
+    text-align:center;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    background:var(--glass);
+
+}
+
+.stats-box h2{
+
+    color:var(--gold);
+
+}
+
+/* ==================================================
+   CTA
+================================================== */
+
+.cta-section{
+
+    background:
+    linear-gradient(
+    135deg,
+    rgba(212,175,55,.12),
+    rgba(255,255,255,.03)
+    );
+
+}
+
+/* ==================================================
+   MOBILE
+================================================== */
+
+@media(max-width:768px){
+
+    .hero-section{
+
+        text-align:center;
+        padding:80px 0;
+
+    }
+
+    .hero-section h1{
+
+        font-size:3rem;
+
+    }
+
+    .navbar-brand{
+
+        font-size:1rem;
+
+    }
+
+}.hidden-element{
+    opacity:0;
+    transform:translateY(30px);
+    transition:.8s;
+}
+
+.show-element{
+    opacity:1;
+    transform:translateY(0);
+}
